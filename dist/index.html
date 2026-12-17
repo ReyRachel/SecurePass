@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="An educational password strength checker and secure generator."><title>SecurePass — Password Security Toolkit</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar"><div class="brand"><span class="mark" aria-hidden="true">◆</span><span>Secure<span class="accent">Pass</span></span></div><nav><a href="#checker">Strength checker</a><a href="#generator">Generator</a><a href="#tips">Safety tips</a></nav><span class="privacy"><span class="dot"></span> On-device processing</span></header>
+<main>
+<section class="intro"><div><p class="eyebrow">PASSWORD SECURITY TOOLKIT</p><h1>Stronger passwords.<br><span class="accent">Safer accounts.</span></h1><p class="lead">Check password strength, understand security risks, and generate a unique password — all in your browser.</p></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit1"></div><div class="orbit orbit2"></div><div class="lock"><div class="shackle"></div><div class="lock-body"><div class="keyhole"></div></div></div><div class="spark s1">✦</div><div class="spark s2">✦</div></div></section>
+<div class="tools">
+<section class="panel" id="checker"><div class="panel-heading"><span class="panel-icon">◎</span><div><h2>Password strength</h2><p>Evaluate a sample password as you type.</p></div></div>
+<label for="password">Password to analyze</label><div class="field"><input id="password" type="password" autocomplete="off" spellcheck="false" placeholder="Enter a sample password" maxlength="256"><button type="button" class="plain" id="toggle" aria-label="Show password" aria-pressed="false">Show</button></div>
+<div class="strength-line"><span>Strength estimate</span><strong id="rating" aria-live="polite">Not evaluated</strong></div>
+<div class="meter" id="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="metrics"><div><span>Length</span><strong id="count">0 <small>characters</small></strong></div><div><span>Character types</span><strong id="types">0 <small>of 4</small></strong></div></div>
+<div class="requirements"><h3>Security checks</h3><ul id="checks"></ul></div>
+<div class="recommendation"><span class="rec-icon" aria-hidden="true">✦</span><div><strong>Recommendation</strong><p id="recommendation" aria-live="polite">Enter a sample password to see personalized suggestions.</p></div></div>
+<div class="examples"><span>Try an example:</span><button class="chip" data-example="password123">Weak</button><button class="chip" data-example="springlake29">Moderate</button><button class="chip" data-example="9n@Qw7!Bz3&xE6#L">Strong</button><button class="chip reset" id="clear">Clear</button></div>
+</section>
+<section class="panel" id="generator"><div class="panel-heading"><span class="panel-icon">✳</span><div><h2>Password generator</h2><p>Create a random password with your preferences.</p></div></div>
+<label for="generated">Generated password</label><div class="field generated-field"><input id="generated" readonly aria-label="Generated password"><button type="button" class="plain" id="copy">Copy</button></div><div id="generate-status" class="status" role="status"></div>
+<div class="length-heading"><label for="length">Password length</label><output id="length-value" for="length">20</output></div><input type="range" id="length" min="12" max="64" value="20"><div class="range-labels"><span>12 characters</span><span>64 characters</span></div>
+<h3>Include character types</h3><div class="options"><label><input type="checkbox" id="upper" checked><span>Uppercase <small>A–Z</small></span></label><label><input type="checkbox" id="lower" checked><span>Lowercase <small>a–z</small></span></label><label><input type="checkbox" id="numbers" checked><span>Numbers <small>0–9</small></span></label><label><input type="checkbox" id="symbols" checked><span>Symbols <small>!@#&amp;</small></span></label></div>
+<button id="generate" class="primary">Generate new password</button><button id="analyze" class="secondary">Analyze generated password</button>
+<div class="safe-note"><span aria-hidden="true">◈</span><div><strong>Private by design</strong><p>Passwords are processed in memory and never sent to a server or saved by this application.</p></div></div>
+</section>
+</div>
+<section class="tips" id="tips"><div><p class="eyebrow">BEST PRACTICES</p><h2>Build better password habits</h2></div><div class="tip-grid"><article><span>01</span><h3>Make it long</h3><p>Prefer long, unpredictable passwords rather than short, complicated ones.</p></article><article><span>02</span><h3>Keep it unique</h3><p>Use a different password for every account and consider a password manager.</p></article><article><span>03</span><h3>Add another layer</h3><p>Enable multi-factor authentication where available.</p></article></div></section>
+<footer>SecurePass · Cyber Security Capstone Project <span>Educational estimates, not a guarantee of security. Use sample passwords for testing.</span></footer>
+</main><script src="security.js"></script><script src="app.js"></script>
+</body></html>
